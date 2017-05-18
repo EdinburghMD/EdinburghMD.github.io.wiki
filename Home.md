@@ -1,8 +1,6 @@
 # Presentations from Edinburgh Simulation Day Meeting 8/5/2017
 
-School of Chemistry -- Philip Camp
-
-[](Presentation_Chemistry.pdf)
+[School of Chemistry -- Philip Camp](Presentation_Chemistry.pdf)
 
 School of Physics -- Davide Marenduzzo
 
