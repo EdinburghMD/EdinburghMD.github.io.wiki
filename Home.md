@@ -2,7 +2,7 @@
 
 School of Chemistry -- Philip Camp
 
-[Presentation](Media/Presentation_Chemistry.pdf)
+[[Presentation|Media/Presentation_Chemistry.pdf]]
 
 School of Physics -- Davide Marenduzzo
 
